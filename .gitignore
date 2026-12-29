@@ -1,0 +1,6 @@
+.env
+.qq-mail-ai-reply-state.json
+.qq-mail-ai-reply-state.json.lock
+*.log
+__pycache__/
+*.pyc
